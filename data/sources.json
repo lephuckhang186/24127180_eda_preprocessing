@@ -1,0 +1,30 @@
+{
+  "adult_revision": "92a7e798c55daf34bcf1ff4863e480616dea38c6",
+  "banking77_revision": "57ec275d8078af65b7731c2a98be812d844a6d6b",
+  "files": [
+    {
+      "path": "data/raw/adult/adult.csv",
+      "url": "https://huggingface.co/datasets/scikit-learn/adult-census-income/resolve/92a7e798c55daf34bcf1ff4863e480616dea38c6/adult.csv",
+      "bytes": 4104734,
+      "sha256": "250e154ed75714ae57a564926d66c6319cd6aac1bcd32774cc76841a88d74e53"
+    },
+    {
+      "path": "data/raw/banking77/train.csv",
+      "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/train.csv",
+      "bytes": 839073,
+      "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+    },
+    {
+      "path": "data/raw/banking77/test.csv",
+      "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv",
+      "bytes": 239961,
+      "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+    },
+    {
+      "path": "data/raw/banking77/categories.json",
+      "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/categories.json",
+      "bytes": 2036,
+      "sha256": "53261da888122daf2d120d925458631d9619e15d82e56052e7a42e535ce32b63"
+    }
+  ]
+}

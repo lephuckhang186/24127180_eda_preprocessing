@@ -1,0 +1,30 @@
+[project]
+name = "24127180-lab1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "khangle", email = "khangle@example.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "gensim>=4.3.3",
+    "matplotlib>=3.11.2",
+    "missingno>=0.5.2",
+    "nltk>=3.9.1",
+    "numpy>=2.5.4",
+    "pandas>=3.1.0",
+    "scipy>=1.16.0",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "tokenizers>=0.22.0",
+    "wordcloud>=1.9.4",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter-book>=2",
+    "nbformat>=5.11.1",
+]
+

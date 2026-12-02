@@ -1,0 +1,25 @@
+version: 1
+project:
+  id: lab1-data-preprocessing-24127180
+  title: "Lab 1: Tiền xử lý dữ liệu (Data Preprocessing)"
+  description: "Báo cáo thực nghiệm EDA và tiền xử lý dữ liệu cho bộ dữ liệu bảng Adult Census Income và dữ liệu văn bản Banking77."
+  authors:
+    - name: "24127180 - khangle"
+  github: https://github.com/lephuckhang186/24127180_Lab1
+  toc:
+    - file: index.md
+    - title: "Phần 1: Dữ liệu bảng — Adult Census Income"
+      children:
+        - file: 01_eda_tabular.ipynb
+        # Mở dần các chương bên dưới khi hoàn thành và lưu đủ output:
+        # - file: 02_preprocessing_tabular.ipynb
+    # - title: "Phần 2: Dữ liệu văn bản — Banking77"
+    #   children:
+    #     - file: 03_eda_text.ipynb
+    #     - file: 04_preprocessing_text.ipynb
+    # - file: 05_comparison_and_conclusion.ipynb
+site:
+  template: book-theme
+  title: "Lab 1: Tiền xử lý dữ liệu"
+  options:
+    folders: true

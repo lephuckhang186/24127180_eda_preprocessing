@@ -1,1 +1,47 @@
-AGENT.md
+# Local tutoring instructions (keep the existing local-only preference).
+/AGENT.md
+/AGENTS.md
+
+# Python environments and generated package files.
+/.venv/
+/.uv-cache/
+/venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Notebook checkpoints and generated book output.
+.ipynb_checkpoints/
+_build/
+.jupyter_cache/
+
+# Downloaded and processed datasets; source metadata stays tracked.
+/data/raw/
+/data/processed/
+
+# Test, lint and coverage caches.
+.pytest_cache/
+/.pytest-tmp/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local configuration, editor scratch files and OS metadata.
+.env
+.env.*
+!.env.example
+.idea/
+*.swp
+*.swo
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local agent state and one-off helper scripts (keep download_data.py tracked).
+/.omx/
+/scripts/complete_notebooks.py
