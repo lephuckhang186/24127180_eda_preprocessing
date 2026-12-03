@@ -11,8 +11,7 @@ project:
     - title: "Phần 1: Dữ liệu bảng — Adult Census Income"
       children:
         - file: 01_eda_tabular.ipynb
-        # Mở dần các chương bên dưới khi hoàn thành và lưu đủ output:
-        # - file: 02_preprocessing_tabular.ipynb
+        - file: 02_preprocessing_tabular.ipynb
     # - title: "Phần 2: Dữ liệu văn bản — Banking77"
     #   children:
     #     - file: 03_eda_text.ipynb
