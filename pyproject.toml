@@ -20,6 +20,7 @@ dependencies = [
     "tokenizers>=0.22.0",
     "wordcloud>=1.9.4",
     "sentence-transformers>=6.3.0",
+    "imbalanced-learn>=0.13",
 ]
 
 [dependency-groups]
