@@ -16,7 +16,7 @@ project:
       children:
         - file: 03_eda_text.ipynb
         - file: 04_preprocessing_text.ipynb
-    # - file: 05_comparison_and_conclusion.ipynb
+    - file: 05_comparison_and_conclusion.ipynb
 site:
   template: book-theme
   title: "Lab 1: Tiền xử lý dữ liệu"
