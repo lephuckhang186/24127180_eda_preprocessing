@@ -1,10 +1,12 @@
 # Lab 1: Tiền xử lý dữ liệu
 
-Hai phần đã chọn: **Adult Census Income** (bảng) và **Banking77** (văn bản).
+**Sinh viên:** `Lê Phúc Khang` · **MSSV:** `24127180`
+
+Báo cáo gồm EDA, tiền xử lý và so sánh kết quả trên **Adult Census Income** (bảng) và **Banking77** (văn bản). [Đọc báo cáo trên GitHub Pages](https://lephuckhang186.github.io/24127180_eda_preprocessing/).
 
 - [Đề và rubric](https://hcmus-cs-ta.github.io/lab-book/data-mining/projects/preprocessing/)
-- [Adult Census Income](https://huggingface.co/datasets/scikit-learn/adult-census-income)
-- [Banking77](https://huggingface.co/datasets/PolyAI/banking77)
+- [Adult Census Income](https://huggingface.co/datasets/scikit-learn/adult-census-income) · 32.561 bản ghi, 14 đặc trưng, dự đoán nhóm thu nhập.
+- [Banking77](https://huggingface.co/datasets/PolyAI/banking77) · 10.003 câu train, 3.080 câu test, phân loại 77 intent ngân hàng.
 
 ## Chuẩn bị môi trường và dữ liệu
 
@@ -23,9 +25,17 @@ Mở thư mục gốc của repo trong VS Code, rồi mở notebook trong `book/
 
 Trong một ô code, chạy `import sys; print(sys.executable)` để xác nhận kernel thật sự là `.venv` của dự án. Việc cài kernel không tự xác nhận kernel đã được chọn trong giao diện VS Code.
 
-Các file notebook ban đầu chỉ có cấu trúc hợp lệ, chưa chứa bài giải. Sinh viên tự thêm Markdown giải thích, code và nhận xét theo từng bước hướng dẫn.
+Chạy các ô từ đầu đến cuối và lưu notebook kèm output. Năm chương gồm EDA và tiền xử lý Adult (01–02), EDA và tiền xử lý Banking77 (03–04), so sánh và kết luận (05).
 
-Các notebook và nội dung báo cáo nằm trong `book/`.
+### Sentence Transformer (nâng cao)
+
+Cài thư viện tùy chọn vào môi trường `.venv` từ thư mục gốc:
+
+```powershell
+uv pip install sentence-transformers
+```
+
+Trong mục 6 của [Notebook 04](book/04_preprocessing_text.ipynb), bật `RUN_SENTENCE_TRANSFORMER = True`. Nếu đây là lần đầu tải mô hình, bật thêm `DOWNLOAD_SENTENCE_MODEL = True` và kết nối mạng. Chạy các ô trước mục 6 để tạo dữ liệu so sánh, rồi chạy và lưu bảng kết quả. Bảng báo cáo silhouette K-Means trên cùng mẫu validation và F1-macro Linear SVM trên cùng 5 fold train cho TF-IDF và Sentence Transformer.
 
 ## Build Jupyter Book (v2 / MyST)
 

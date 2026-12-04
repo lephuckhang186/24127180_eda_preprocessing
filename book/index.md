@@ -8,7 +8,7 @@ Báo cáo thực nghiệm Khai phá dữ liệu (Data Mining) — phân tích kh
 ## Thông tin đồ án
 
 - **Mã số sinh viên:** `24127180`
-- **Repository:** [lephuckhang186/24127180_Lab1](https://github.com/lephuckhang186/24127180_Lab1)
+- **Repository:** [lephuckhang186/24127180_eda_preprocessing](https://github.com/lephuckhang186/24127180_eda_preprocessing)
 - **Đề bài & Rubric:** [HCMUS Data Mining — Preprocessing Project](https://hcmus-cs-ta.github.io/lab-book/data-mining/projects/preprocessing/)
 
 ## Tái lập môi trường và dữ liệu
@@ -24,10 +24,10 @@ Dữ liệu gốc được lưu cục bộ tại `data/raw/` (không đưa lên 
 
 ## Cấu trúc báo cáo
 
-| Chương | Nội dung | Trạng thái |
-| :--- | :--- | :--- |
-| Chương 1 | EDA dữ liệu bảng — Adult Census Income (`01_eda_tabular.ipynb`) | Hoàn thành |
-| Chương 2 | Tiền xử lý dữ liệu bảng — Adult Census Income (`02_preprocessing_tabular.ipynb`) | Đang thực hiện |
-| Chương 3 | EDA dữ liệu văn bản — Banking77 (`03_eda_text.ipynb`) | Đang thực hiện |
-| Chương 4 | Tiền xử lý dữ liệu văn bản — Banking77 (`04_preprocessing_text.ipynb`) | Đang thực hiện |
-| Chương 5 | So sánh tổng hợp và kết luận (`05_comparison_and_conclusion.ipynb`) | Đang thực hiện |
+| Chương | Nội dung |
+| :--- | :--- |
+| 01 | [EDA dữ liệu bảng — Adult Census Income](01_eda_tabular.ipynb) |
+| 02 | [Tiền xử lý dữ liệu bảng — Adult Census Income](02_preprocessing_tabular.ipynb) |
+| 03 | [EDA dữ liệu văn bản — Banking77](03_eda_text.ipynb) |
+| 04 | [Tiền xử lý dữ liệu văn bản — Banking77](04_preprocessing_text.ipynb) |
+| 05 | [So sánh tổng hợp và kết luận](05_comparison_and_conclusion.ipynb) |
