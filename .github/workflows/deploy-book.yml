@@ -34,7 +34,7 @@ jobs:
           enable-cache: true
 
       - name: Install Jupyter Book dev dependencies
-        run: uv sync --locked --no-default-groups --group dev
+        run: uv sync --locked --only-group dev
 
       - name: Build Jupyter Book HTML
         working-directory: book

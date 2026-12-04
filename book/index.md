@@ -7,7 +7,7 @@ Báo cáo thực nghiệm Khai phá dữ liệu (Data Mining) — phân tích kh
 
 ## Thông tin đồ án
 
-- **Mã số sinh viên:** `24127180`
+- **Sinh viên:** `Lê Phúc Khang` · **MSSV:** `24127180`
 - **Repository:** [lephuckhang186/24127180_eda_preprocessing](https://github.com/lephuckhang186/24127180_eda_preprocessing)
 - **Đề bài & Rubric:** [HCMUS Data Mining — Preprocessing Project](https://hcmus-cs-ta.github.io/lab-book/data-mining/projects/preprocessing/)
 
@@ -31,3 +31,4 @@ Dữ liệu gốc được lưu cục bộ tại `data/raw/` (không đưa lên 
 | 03 | [EDA dữ liệu văn bản — Banking77](03_eda_text.ipynb) |
 | 04 | [Tiền xử lý dữ liệu văn bản — Banking77](04_preprocessing_text.ipynb) |
 | 05 | [So sánh tổng hợp và kết luận](05_comparison_and_conclusion.ipynb) |
+| Tóm tắt | [Báo cáo tóm tắt](report.md) |

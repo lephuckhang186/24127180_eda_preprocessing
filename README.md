@@ -29,13 +29,9 @@ Chạy các ô từ đầu đến cuối và lưu notebook kèm output. Năm ch�
 
 ### Sentence Transformer (nâng cao)
 
-Cài thư viện tùy chọn vào môi trường `.venv` từ thư mục gốc:
+`sentence-transformers` nằm trong dependency của dự án nên `uv sync --locked` đã cài sẵn. Lần chạy đầu của [Notebook 04](book/04_preprocessing_text.ipynb) cần mạng để tải mô hình `all-MiniLM-L6-v2`; sau đó có thể đặt `DOWNLOAD_SENTENCE_MODEL = False` để chỉ dùng cache.
 
-```powershell
-uv pip install sentence-transformers
-```
-
-Trong mục 6 của [Notebook 04](book/04_preprocessing_text.ipynb), bật `RUN_SENTENCE_TRANSFORMER = True`. Nếu đây là lần đầu tải mô hình, bật thêm `DOWNLOAD_SENTENCE_MODEL = True` và kết nối mạng. Chạy các ô trước mục 6 để tạo dữ liệu so sánh, rồi chạy và lưu bảng kết quả. Bảng báo cáo silhouette K-Means trên cùng mẫu validation và F1-macro Linear SVM trên cùng 5 fold train cho TF-IDF và Sentence Transformer.
+Chương 02 và 04 lưu bảng kết quả vào `data/processed/`; chương 05 đọc lại các bảng này nên cần chạy theo thứ tự 01 → 05. Chạy lại cả năm chương trên CPU mất khoảng 15 phút, chủ yếu ở chương 02 và 04. `requirements.txt` (xuất từ `uv.lock`) dành cho người dùng pip.
 
 ## Build Jupyter Book (v2 / MyST)
 

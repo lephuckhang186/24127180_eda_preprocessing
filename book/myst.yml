@@ -5,7 +5,7 @@ project:
   description: "Báo cáo thực nghiệm EDA và tiền xử lý dữ liệu cho bộ dữ liệu bảng Adult Census Income và dữ liệu văn bản Banking77."
   authors:
     - name: "24127180 - khangle"
-  github: https://github.com/lephuckhang186/24127180_Lab1
+  github: https://github.com/lephuckhang186/24127180_eda_preprocessing
   toc:
     - file: index.md
     - title: "Phần 1: Dữ liệu bảng — Adult Census Income"
@@ -17,6 +17,7 @@ project:
         - file: 03_eda_text.ipynb
         - file: 04_preprocessing_text.ipynb
     - file: 05_comparison_and_conclusion.ipynb
+    - file: report.md
 site:
   template: book-theme
   title: "Lab 1: Tiền xử lý dữ liệu"
